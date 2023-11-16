@@ -10,7 +10,7 @@ LegaleseScript is a pseudo-programming language designed for creating clear, str
 - [Testing Contracts](#testing-contracts)
 
 ## Language Specification
-- [Syntax Overview](../syntax-overview)
+- [Syntax Overview](../Syntax-Overview)
 - [Variables and Data Types](#variables-and-data-types)
 - [Sections and Clauses](#sections-and-clauses)
 - [References and Importing](#references-and-importing)
