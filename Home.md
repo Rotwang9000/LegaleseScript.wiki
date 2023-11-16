@@ -15,6 +15,10 @@ LegaleseScript is a pseudo-programming language designed for creating clear, str
 - [Sections and Clauses](Sections-and-Clauses)
 - [References and Importing](References-and-Importing)
 - [Classes and Internal Referencing](Classes-and-Internal-Referencing)
+- [Boilerplate Clauses and Parameterization](Boilerplate-Clauses-and-Parameterization)
+- [Variable Interpolation in Text](Variable-Interpolation-in-Text)
+
+
 
 ## [Examples](Examples)
 Practical examples of LegaleseScript in action.
