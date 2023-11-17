@@ -27,8 +27,7 @@ LegaleseScript is a pseudo-programming language designed for creating clear, str
 ## Document Handling
 - [Version Tracking](Version-Tracking)
 - [Audit Trails](Audit-Trails)
-- [
-
+- [Standard File Structure](Standard-File-Structure)
 
 ## Monitization and Marketplace
 [Monetization](Monetization-of-Legal-Clauses)
