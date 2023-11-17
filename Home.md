@@ -18,6 +18,12 @@ LegaleseScript is a pseudo-programming language designed for creating clear, str
 - [Boilerplate Clauses and Parameterization](Boilerplate-Clauses-and-Parameterization)
 - [Variable Interpolation in Text](Variable-Interpolation-in-Text)
 - [Ambiguity](Ambiguity)
+- [Jurisdiction‐Specific Inclusion](Jurisdiction‐Specific-Inclusion)
+
+### Referencing
+- [Standard Reference System](Standard-Reference-System)
+- [Granular Reference System](Granular-Reference-System)
+
 
 ## [Integration](LegaleseScript-Integration-Layer)
 The Integration Layer provides necessary services to support the use of LegaleseScript within a broader IT infrastructure.
