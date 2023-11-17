@@ -24,6 +24,7 @@ LegaleseScript is a pseudo-programming language designed for creating clear, str
 - [Standard Reference System](Standard-Reference-System)
 - [Granular Reference System](Granular-Reference-System)
 
+## [Monetization](Monetization-of-Legal-Clauses)
 
 ## [Integration](LegaleseScript-Integration-Layer)
 The Integration Layer provides necessary services to support the use of LegaleseScript within a broader IT infrastructure.
