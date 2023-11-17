@@ -24,6 +24,12 @@ LegaleseScript is a pseudo-programming language designed for creating clear, str
 - [Standard Reference System](Standard-Reference-System)
 - [Granular Reference System](Granular-Reference-System)
 
+## Document Handling
+- [Version Tracking](Version-Tracking)
+- [Audit Trails](Audit-Trails)
+- [
+
+
 ## Monitization and Marketplace
 [Monetization](Monetization-of-Legal-Clauses)
 [Structured Clause Import System with Services](Structured-Clause-Import-System-with-Services)
@@ -36,7 +42,7 @@ The Integration Layer provides necessary services to support the use of Legalese
 - [Digital Signing](Digital-Signing)
 - [Secure Document Storage](Secure-Document-Storage)
 - [Security](Security)
-
+- [Contract Deployment](Contract-Deployment)
 
 
 ## [Examples](Examples)
