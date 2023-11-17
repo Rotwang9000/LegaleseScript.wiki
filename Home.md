@@ -27,9 +27,17 @@ LegaleseScript is a pseudo-programming language designed for creating clear, str
 ## Monitization and Marketplace
 [Monetization](Monetization-of-Legal-Clauses)
 [Structured Clause Import System with Services](Structured-Clause-Import-System-with-Services)
+[Service Verification Protocol](Service-Verification-Protocol)
 
 ## [Integration](LegaleseScript-Integration-Layer)
 The Integration Layer provides necessary services to support the use of LegaleseScript within a broader IT infrastructure.
+
+## External Services
+- [Digital Signing](Digital-Signing)
+- [Secure Document Storage](Secure-Document-Storage)
+- [Security](Security)
+
+
 
 ## [Examples](Examples)
 Practical examples of LegaleseScript in action.
