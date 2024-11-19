@@ -4,6 +4,8 @@ Welcome to the LegaleseScript Documentation! This wiki is dedicated to providing
 ## Introduction
 LegaleseScript is a pseudo-programming language designed for creating clear, structured, and testable legal contracts. It borrows elements from Java-like syntax to be accessible to those with a programming background while remaining understandable for legal professionals.
 
+There is a gpt translator here: [LegaleseGPT](https://chatgpt.com/g/g-6cU4bedQw-complete-legal-code-translator)
+
 ## Getting Started
 - [Installation](Installation)
 - [Your First Contract](Your-First-Contract)
